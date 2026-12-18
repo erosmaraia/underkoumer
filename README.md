@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="logo.svg" width="220" alt="UNDERKOUMER">
+  <img src="logo.png" width="560" alt="UNDERKOUMER">
 </p>
-
-<h1 align="center">UNDERKOUMER</h1>
 
 <p align="center">Jeu western 3D multijoueur gratuit : cache-toi dans la foule, ou débusque les cachés.</p>
 
